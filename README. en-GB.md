@@ -1,6 +1,6 @@
-[🇧🇷 PT](README.md) | **🇬🇧 EN-GB**
-
 # 🎵 Bubble Sort: song plays
+
+<img src="https://flagcdn.com/w20/br.png" width="16" height="11" alt="BR"> [PT](README.md) &nbsp;·&nbsp; <img src="https://flagcdn.com/w20/gb.png" width="16" height="11" alt="GB"> **EN-GB**
 
 A C program that sorts songs by number of plays using the **Bubble Sort** algorithm, in both ascending and descending order.
 
@@ -39,7 +39,7 @@ On Windows, the executable has the `.exe` extension and, with Visual Studio, is 
 
 The program's output is in Portuguese.
 
-```
+```text
 === ORDEM CRESCENTE ===
 Pos  Música      Reproduções
 ----------------------------------
